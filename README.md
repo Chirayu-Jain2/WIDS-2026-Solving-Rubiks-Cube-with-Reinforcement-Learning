@@ -20,22 +20,22 @@ By the end, you'll have your own cube-solving agent built completely from scratc
 
 Bonus: Take your agent on the Pyraminx (the pyramid cube)!
 
-## Week 0
+Week 0
 
-Python, OOP, NumPy and Matplotlib: everything you need before the project starts. Resources, notebooks and the Spider-Man exercise are [here](./Week%200/).
+Get your tools ready and build the cube. Python, OOP, NumPy and Matplotlib, then you write your own 2×2 Rubik's Cube and time how fast your fingers do each move. Those times will matter later. Resources, notebooks and tasks are here.
 
-## Week 1
+Week 1
 
-Multi-Armed Bandits and the trade-off between exploration and exploitation, from Chapter 2 of Sutton and Barto (available in the [Resources](./Resources/) folder). Details [here](./Week%201/).
+Your first real RL problem: multi-armed bandits. How do you find the best option when the only way to learn is to try things? This is the explore vs exploit trade-off, and it shows up in everything that follows. From Chapter 2 of Sutton and Barto (available in the Resources folder). 
 
-## Week 2
+Week 2
 
-MDPs, the Bellman equation and value iteration.
+MDPs: states, actions, rewards and the Bellman equation, the language every RL problem is written in. By the end, your cube becomes an environment an agent can actually play in.
 
-## Week 3
+Week 3
 
-Q-learning, and building the 2×2 Rubik's Cube.
+Value iteration and policy iteration. You'll compute the best possible solution for every single one of the 3,674,160 positions of the 2×2, both the shortest one and the fastest one for your hands.
 
-## Week 4
+Week 4
 
-Solve the cube!
+Q-learning. Your agent learns to solve the cube on its own, purely by trial and error. Then you check it against the best possible solutions.
