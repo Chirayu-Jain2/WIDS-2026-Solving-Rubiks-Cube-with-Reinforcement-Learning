@@ -25,3 +25,27 @@ Open [`spiderman_blackout.ipynb`](spiderman_blackout.ipynb), read the story, and
 
 To run the task:
 - Uncomment the self-checks in the second-last cell as you finish each TODO, then run all the cells.
+
+## Task: Cube and Timing
+
+Open [`cube_and_timing.ipynb`](cube_and_timing.ipynb). This is where the actual project starts. You will build the 2×2 Rubik's Cube that our agent learns on, and measure how fast your own fingers do each move.
+
+You can finish this task any time until the end of Week 1.
+
+- Part A: the cube
+  - Exercise 1: write the R and F moves using the sticker diagram
+  - Exercise 2: fill in the `Cube2x2` class (make a solved cube, do moves, check if it is solved, scramble it)
+- Part B: timing your fingers
+  - Time yourself doing each move with a phone stopwatch and fill in your times
+  - Exercise 3: write `summarize` and `sample_time`
+
+What you need from the notes above:
+- Python basics: strings, loops, lists, dictionaries and tuples
+- OOP: classes, `__init__` and `self`
+- NumPy: fancy indexing (section 7) and random numbers (section 14)
+
+For Part B you need a 2×2 (a 3×3 also works) and a stopwatch. No cube? Leave `USE_DEFAULT = True` in the notebook to use the example timings.
+
+To run the task:
+- Run the setup cell first. You don't need to read or change it.
+- After each exercise, run the check cell below it. If all the checks pass, move on.
